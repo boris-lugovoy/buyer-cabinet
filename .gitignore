@@ -1,0 +1,13 @@
+.local-materials/
+node_modules/
+dist/
+.npm-cache/
+.browsers/
+coverage/
+playwright-report/
+test-results/
+*.tsbuildinfo
+.env*
+*.local
+/core
+/core.[0-9]*

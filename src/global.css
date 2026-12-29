@@ -1,0 +1,143 @@
+:root {
+  font-family: 'Golos Text Variable', Arial, sans-serif;
+  color: #172d40;
+  background: #f3f6f9;
+  --ink: #172d40;
+  --muted: #586d80;
+  --line: #e1e8ed;
+  --teal: #00796e;
+  --mint: #e4f7f3;
+  --radius: 18px;
+  --page: min(1224px, 92%);
+  font-synthesis: none;
+  -webkit-font-smoothing: antialiased;
+}
+* {
+  box-sizing: border-box;
+}
+body,
+h1,
+h2,
+h3,
+p,
+ol,
+dd {
+  margin: 0;
+}
+body {
+  font-size: 14px;
+  line-height: 1.5;
+}
+button,
+input,
+select {
+  font: inherit;
+  color: inherit;
+  background: none;
+  border: none;
+  padding: 0;
+}
+button,
+select,
+a {
+  cursor: pointer;
+  touch-action: manipulation;
+}
+button:hover {
+  color: var(--teal);
+}
+:focus-visible {
+  outline: 3px solid #3475de;
+  outline-offset: 3px;
+}
+svg {
+  flex-shrink: 0;
+}
+header {
+  background: white;
+  border-bottom: 1px solid var(--line);
+}
+main,
+header > div {
+  width: var(--page);
+  margin-inline: auto;
+}
+main {
+  padding-bottom: 64px;
+}
+h1,
+h2,
+h3 {
+  line-height: 1.22;
+  font-weight: 650;
+  letter-spacing: -0.03em;
+}
+h1 {
+  font-size: clamp(26px, 3vw, 34px);
+}
+h2 {
+  font-size: 22px;
+}
+p {
+  color: var(--muted);
+}
+section,
+dialog {
+  background: white;
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  box-shadow:
+    0 3px 6px #203a5204,
+    0 1px 2px #203a5205;
+}
+section[role='alert'] {
+  padding: 30px;
+  margin-top: 30px;
+}
+dialog {
+  color: inherit;
+  width: min(460px, 94%);
+  padding: 24px;
+  overflow-wrap: anywhere;
+}
+dialog::backdrop {
+  background: #10233770;
+}
+dialog button {
+  display: grid;
+  place-items: center;
+  min-width: 36px;
+  height: 36px;
+  border-radius: 10px;
+  background: #f3f6f9;
+}
+dl {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  gap: 12px 20px;
+  margin-block: 24px;
+}
+dt {
+  color: var(--muted);
+}
+dd {
+  font-weight: 550;
+}
+@media (max-width: 600px) {
+  :root {
+    --radius: 15px;
+    --page: calc(100% - 28px);
+  }
+  h2 {
+    font-size: 20px;
+  }
+  dialog {
+    padding: 16px;
+  }
+  dl {
+    display: block;
+  }
+  dd {
+    margin-bottom: 8px;
+  }
+}

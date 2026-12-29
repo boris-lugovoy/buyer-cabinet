@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 122" fill="none">
+ <defs>
+  <linearGradient id="top" x2="1" y2="1"><stop stop-color="#bdf7ea"/><stop offset="1" stop-color="#72dcca"/></linearGradient>
+  <linearGradient id="left" x2="0" y2="1"><stop stop-color="#53cebb"/><stop offset="1" stop-color="#22ae9e"/></linearGradient>
+  <linearGradient id="right" x2=".8" y2="1"><stop stop-color="#10a995"/><stop offset="1" stop-color="#087e79"/></linearGradient>
+  <g id="box">
+   <path d="M0 0 30 14v31L0 31" fill="url(#left)"/>
+   <path d="M30 14 60 0v31L30 45" fill="url(#right)"/>
+   <path d="M0 0 30-14 60 0 30 14Z" fill="url(#top)"/>
+   <path d="m13-6 30 14 6-3-30-14" fill="#e4fff8"/>
+   <path d="m43 8 6-3v10l-6 3" fill="#a5ede0"/>
+   <path d="M4 17 18 23.5v10L4 27Z" fill="#f3fffd"/>
+   <path d="m6 20 9 4.2M6 22l6 2.8" stroke="#548789" stroke-width="1.25"/>
+   <path d="M30 14v31" stroke="#9eecdd" stroke-width=".6"/>
+  </g>
+ </defs>
+ <path d="m1 74 105 48 93-44-99-42" fill="#e3f6f3"/>
+ <path d="m14 55 122 57m-94-70 123 57M46 109l120-56M20 95l120-56" stroke="#bce6e2" stroke-dasharray="3 4"/>
+ <path d="m33 78 67 31 68-31-68-31Z" fill="#bddbdc"/>
+ <g fill="#203f54"><path d="m36 68 64 30v10L36 78Z"/><path d="m100 98 64-30v10l-64 30Z" fill="#112d40"/></g>
+ <path d="m36 74 64 30 64-30" stroke="#688799" stroke-width="3"/>
+ <path d="m36 68 64 30 64-30-64-30Z" fill="#5a7987"/>
+ <use href="#box" x="70" y="24"/>
+ <use href="#box" x="102" y="39"/>
+ <use href="#box" x="38" y="39"/>
+ <use href="#box" x="70" y="54"/>
+ <use href="#box" x="70" y="21"/>
+ <g stroke="#3fc4b0" stroke-linecap="round" stroke-width="2">
+  <path d="M26 27v8m-4-4h8m138-13v8m-4-4h8m8 34v5m-2.5-2.5h5"/>
+ </g>
+</svg>

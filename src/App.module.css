@@ -1,0 +1,135 @@
+.row,
+.brand,
+.switcher,
+.heading,
+.company {
+  display: flex;
+  align-items: center;
+}
+.row,
+.heading {
+  justify-content: space-between;
+}
+header .row {
+  min-height: 74px;
+}
+.brand {
+  gap: 12px;
+  font-size: 19px;
+  letter-spacing: -0.035em;
+  font-weight: 650;
+}
+.switcher {
+  position: relative;
+  gap: 8px;
+  color: var(--muted);
+  font-size: 13px;
+}
+.switcher select {
+  background: #f6f8fa;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  color: var(--ink);
+  font-weight: 500;
+  appearance: none;
+  padding: 9px 35px 9px 13px;
+  margin-left: 4px;
+}
+.switcher select:hover {
+  border-color: #9bb2bf;
+}
+.switcher svg:last-child {
+  position: absolute;
+  right: 11px;
+  pointer-events: none;
+}
+.heading {
+  margin: 31px 0 23px;
+}
+.company {
+  gap: 9px;
+  color: #42586b;
+  font-weight: 500;
+}
+.company svg {
+  color: #6b8090;
+}
+.company span {
+  margin-left: 7px;
+  color: var(--teal);
+  font-size: 13px;
+}
+.company:hover span {
+  text-decoration: underline;
+}
+.demo {
+  background: #fff3dc;
+  border-radius: 10px;
+  padding: 12px 18px;
+  margin-bottom: 16px;
+  color: #80500d;
+}
+@media (max-width: 760px) {
+  .heading {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 6px;
+    margin: 22px 0 16px;
+  }
+  .company {
+    font-size: 13px;
+    min-height: 34px;
+    gap: 6px;
+    text-align: left;
+  }
+  .company span {
+    margin-left: 3px;
+  }
+  .switcher span,
+  .switcher svg:first-child {
+    display: none;
+  }
+}
+@media (max-width: 590px) {
+  .brand {
+    gap: 7px;
+    font-size: 15px;
+    line-height: 1.1;
+    max-width: 145px;
+  }
+  .brand img {
+    width: 29px;
+    height: 29px;
+  }
+  header .row {
+    min-height: 64px;
+    gap: 5px;
+  }
+  .switcher {
+    font-size: 12px;
+    min-width: 0;
+  }
+  .switcher select {
+    min-width: 0;
+    width: 100%;
+    margin: 0;
+    padding: 10px 24px 10px 8px;
+  }
+  .switcher svg:last-child {
+    right: 6px;
+  }
+}
+
+@media (max-width: 359px) {
+  header .row {
+    flex-wrap: wrap;
+    padding-block: 10px;
+    gap: 9px;
+  }
+  .brand {
+    max-width: none;
+  }
+  .switcher {
+    width: 100%;
+  }
+}
